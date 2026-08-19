@@ -1,16 +1,22 @@
 ## Hi there 👋
 
-<!--
-**jaicaicedo1998/jaicaicedo1998** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👋 Hi there! 🖖
 
-Here are some ideas to get you started:
+:computer: **Creador de soluciones con Microsoft 365**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+:pencil: **Excel + Power Query + Power BI + DAX**
+
+:gear: **Automatización de procesos y herramientas de gestión**
+
+:cloud: **SharePoint & Microsoft 365**
+
+:books: **Aprendiendo Git, desarrollo y nuevas tecnologías**
+
+:bulb: **Me gusta convertir problemas reales en soluciones sencillas**
+
+:robot: **Explorando cómo aplicar IA y automatización a proyectos reales**
+
+### Vías de contacto
+
+💻 **GitHub**  
+🚀 **Proyectos y experimentos**
